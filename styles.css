@@ -47,3 +47,14 @@ body[dir="rtl"] .cv-summary,body[dir="rtl"] .cv-facts article,body[dir="rtl"] .c
   .hero-card .profile-photo { max-width:175px; }
   .hero-card .hero-card-line,.hero-card p,.hero-card strong,.hero-card span { display:none; }
 }
+
+/* Professional contact links */
+.contact-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.contact-detail { display:flex; flex-direction:column; align-items:flex-start; gap:14px; min-width:0; }
+.contact-detail h3 { font-size:17px; margin:0; }
+.contact-detail p { margin:0 !important; color:var(--muted); font-weight:400; }
+.contact-value { color:var(--navy); font-size:14px; font-weight:600; max-width:100%; overflow-wrap:anywhere; text-decoration:none; }
+.contact-action { display:inline-block; border:1px solid #c4d8e5; border-radius:9px; color:var(--blue); padding:9px 14px; text-decoration:none; font-size:12px; font-weight:700; margin-top:auto; }
+.contact-action:hover,.contact-action:focus-visible { background:var(--sky); border-color:var(--blue); }
+@media(max-width:1000px){ .contact-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:650px){ .contact-grid { grid-template-columns:1fr; } }
