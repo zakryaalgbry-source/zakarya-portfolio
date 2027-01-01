@@ -58,3 +58,6 @@ body[dir="rtl"] .cv-summary,body[dir="rtl"] .cv-facts article,body[dir="rtl"] .c
 .contact-action:hover,.contact-action:focus-visible { background:var(--sky); border-color:var(--blue); }
 @media(max-width:1000px){ .contact-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:650px){ .contact-grid { grid-template-columns:1fr; } }
+
+/* Three-language selector and Russian navigation */
+html[lang="ru"] body{font-family:Manrope,Arial,sans-serif} .lang-switch{max-width:135px;flex-shrink:0} html[lang="ru"] .desktop-nav{gap:clamp(10px,1.5vw,25px)} html[lang="ru"] .desktop-nav a{white-space:nowrap} @media(max-width:1050px){html[lang="ru"] .desktop-nav{gap:10px}html[lang="ru"] .brand{letter-spacing:.4px}}
